@@ -1,27 +1,28 @@
 # Siam Axis Website
 
-Production-ready static corporate landing page scaffold for **Siam Axis**.
+Fresh corporate website build for **Siam Axis**.
 
-## Structure
-- `index.html` — main landing page
-- `styles.css` — site styling
+## Files
+- `index.html` — homepage
+- `about.html` — secondary company/about page
+- `styles.css` — shared styles
+- `.gitignore`
 
-## Sections
+## Included sections
 - Hero
-- Trust signals
+- Trust strip
 - About
 - Services
-- Proof / differentiators
+- Results / proof
 - CTA
 - Footer
 
-## Run locally
-Open `index.html` in a browser, or serve the folder with any static server.
+## Local run
+Open `index.html` directly or serve with a static server.
 
-Example:
 ```bash
 python3 -m http.server 8080
 ```
 
-## Notes
-This is a clean static baseline that can be extended into a React/Next.js site later if needed.
+## Status
+Locally committed. GitHub publish requires remote access/auth.
